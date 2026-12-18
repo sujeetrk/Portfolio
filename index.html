@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <meta
+    name="description"
+    content="Sujeeth R K — B.Tech CSE (AI & ML) Engineer (9.23 CGPA). Builder of GPUFlow adaptive CUDA inference scheduler, containerized FastAPI test automation, and LLM optimization systems."
+  />
+  <title>Sujeeth R K — Software, Backend &amp; AI/ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#overview" class="brand" aria-label="Sujeeth R K Overview">
+        <span class="brand-mark">SR</span>
+        <span class="brand-text">
+          <span class="brand-name">Sujeeth R K</span>
+          <span class="brand-role">SWE · Backend · AI/ML</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#overview" class="nav-link active" data-section-link="overview">Overview</a>
+        <a href="#projects" class="nav-link" data-section-link="projects">Projects</a>
+        <a href="#experience" class="nav-link" data-section-link="experience">Experience</a>
+        <a href="#education" class="nav-link" data-section-link="education">Education</a>
+        <a href="#skills" class="nav-link" data-section-link="skills">Skills</a>
+        <a href="#certificates" class="nav-link" data-section-link="certificates">Certificates</a>
+        <a href="#contact" class="nav-link" data-section-link="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://github.com/sujeetrk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-btn"
+          aria-label="GitHub Profile"
+          title="GitHub"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/sujeeth-rk24"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-btn"
+          aria-label="LinkedIn Profile"
+          title="LinkedIn"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <button
+          type="button"
+          class="btn btn-outline btn-sm preview-resume-btn"
+          data-open-resume
+          title="Preview Resume PDF"
+        >
+          Preview Resume
+        </button>
+        <a
+          href="./resume/Sujeeth_RK_Resume.pdf"
+          download="Sujeeth_RK_Resume.pdf"
+          class="btn btn-primary btn-sm"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download Resume
+        </a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile / Tablet Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="mobile-tabs-grid">
+        <a href="#overview" class="nav-link active" data-section-link="overview">Overview</a>
+        <a href="#projects" class="nav-link" data-section-link="projects">Projects</a>
+        <a href="#experience" class="nav-link" data-section-link="experience">Experience</a>
+        <a href="#education" class="nav-link" data-section-link="education">Education</a>
+        <a href="#skills" class="nav-link" data-section-link="skills">Skills</a>
+        <a href="#certificates" class="nav-link" data-section-link="certificates">Certificates</a>
+        <a href="#contact" class="nav-link" data-section-link="contact">Contact</a>
+      </div>
+      <div class="mobile-nav-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-open-resume>Preview Resume</button>
+        <a href="./resume/Sujeeth_RK_Resume.pdf" download="Sujeeth_RK_Resume.pdf" class="btn btn-primary btn-sm">Download Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Overview / Hero (Fits cleanly in 1 viewport) -->
+    <section class="page-section hero" id="overview">
+      <div class="container panel-inner">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>B.Tech CSE (AI &amp; ML) · 2027 Grad · Open to SWE, Backend &amp; AI/ML Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="accent-text">Sujeeth R K</span>.<br />
+            I engineer low-latency systems, resilient APIs &amp; applied AI.
+          </h1>
+
+          <p class="hero-subtitle">
+            Final-year Computer Science &amp; Engineering (AI &amp; ML) undergraduate at Jain University
+            with a <strong>9.23/10 CGPA</strong>. Built an adaptive GPU inference scheduler in
+            <strong>C++/CUDA</strong> with p50/p95/p99 SLA benchmarking, and a containerized
+            <strong>FastAPI + Pytest</strong> REST API test automation framework.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              href="./resume/Sujeeth_RK_Resume.pdf"
+              download="Sujeeth_RK_Resume.pdf"
+              class="btn btn-primary btn-md"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download Resume (PDF)
+            </a>
+            <a href="#certificates" class="btn btn-secondary btn-md">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6"/>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+              View Certificates
+            </a>
+            <a href="#projects" class="btn btn-outline btn-md">
+              Explore Projects ↓
+            </a>
+            <a
+              href="https://github.com/sujeetrk"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-md"
+            >
+              GitHub ↗
+            </a>
+            <a
+              href="https://www.linkedin.com/in/sujeeth-rk24"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-md"
+            >
+              LinkedIn ↗
+            </a>
+          </div>
+
+          <div class="hero-meta-bar">
+            <span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Bengaluru, India
+            </span>
+            <span class="sep">·</span>
+            <button type="button" class="copy-email-btn" id="copyEmailBtn" data-email="sujeetrk2405@gmail.com">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>sujeetrk2405@gmail.com</span>
+              <span class="copy-pill" id="copyPill">Copy</span>
+            </button>
+            <span class="sep">·</span>
+            <a href="tel:+919480284068" class="meta-link">+91 9480284068</a>
+          </div>
+        </div>
+
+        <div class="metrics-strip" aria-label="Key Engineering Highlights">
+          <div class="metric-card">
+            <div class="metric-value mono">−91.99%</div>
+            <div class="metric-label">p99 Latency Reduction</div>
+            <div class="metric-sub">GPUFlow AI Priority + SLA vs FIFO</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value mono">18 / 18</div>
+            <div class="metric-label">API Tests Passing</div>
+            <div class="metric-sub">4 Endpoints · 7 Pytest Modules</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value mono">9.23 / 10</div>
+            <div class="metric-label">Academic CGPA</div>
+            <div class="metric-sub">B.Tech CSE (AI &amp; ML), Jain University</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value mono">Shortlisted</div>
+            <div class="metric-label">Adobe Hackathon</div>
+            <div class="metric-sub">Adobe University Hackathon · Aug 2026</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Featured Projects (Fits cleanly in 1 viewport) -->
+    <section class="page-section section-alt" id="projects">
+      <div class="container panel-inner">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Selected Engineering Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <a href="https://github.com/sujeetrk" target="_blank" rel="noopener noreferrer" class="text-link">
+            Explore all repositories on GitHub ↗
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top-row">
+              <span class="project-badge badge-blue">Systems &amp; GPU Inference</span>
+              <a
+                href="https://github.com/sujeetrk/gpuflow-x"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                gpuflow-x ↗
+              </a>
+            </div>
+
+            <h3 class="project-title">GPUFlow — Adaptive GPU Inference Scheduler</h3>
+            <p class="project-summary">
+              Dynamic batch formation and queue delay engine driven by request age, arrival rate, GPU utilization,
+              VRAM availability, and priority across 4 traffic patterns.
+            </p>
+
+            <div class="project-telemetry compact-telemetry" aria-label="GPUFlow Benchmark Highlights">
+              <div class="bench-row">
+                <div class="bench-label-row">
+                  <span>FIFO Baseline p99</span>
+                  <span class="mono">100%</span>
+                </div>
+                <div class="bench-track">
+                  <div class="bench-fill fill-slate" style="width: 100%"></div>
+                </div>
+              </div>
+              <div class="bench-row">
+                <div class="bench-label-row">
+                  <span>AI Priority + SLA p99</span>
+                  <span class="mono text-emerald">8.01% (−91.99%)</span>
+                </div>
+                <div class="bench-track">
+                  <div class="bench-fill fill-blue" style="width: 8.01%"></div>
+                </div>
+              </div>
+            </div>
+
+            <ul class="project-bullets">
+              <li>3 policies (<code>FIFO</code>, <code>fixed-delay</code>, <code>adaptive</code>) &amp; 4 replay traffic patterns.</li>
+              <li>Benchmarked p50/p95/p99 latency, throughput (15.22% trade-off), &amp; peak VRAM.</li>
+            </ul>
+
+            <div class="tag-row">
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">CUDA</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">GPU Scheduling</span>
+            </div>
+
+            <div class="card-actions">
+              <a
+                href="https://github.com/sujeetrk/gpuflow-x"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                View Source on GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top-row">
+              <span class="project-badge badge-emerald">Backend &amp; Quality Engineering</span>
+              <a
+                href="https://github.com/sujeetrk/rest-api-test-automation.git"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                rest-api-test-automation ↗
+              </a>
+            </div>
+
+            <h3 class="project-title">REST API Automation Framework</h3>
+            <p class="project-summary">
+              Reusable, Dockerized Python test automation suite for FastAPI services covering positive,
+              negative, boundary, and input-validation workflows.
+            </p>
+
+            <div class="inline-telemetry">
+              <div class="inline-stat">
+                <span class="mono strong">18 / 18</span>
+                <span>Passing</span>
+              </div>
+              <div class="inline-stat">
+                <span class="mono strong">4</span>
+                <span>Endpoints</span>
+              </div>
+              <div class="inline-stat">
+                <span class="mono strong">7</span>
+                <span>Modules</span>
+              </div>
+              <div class="inline-stat">
+                <span class="mono strong">Docker</span>
+                <span>Portable</span>
+              </div>
+            </div>
+
+            <ul class="project-bullets">
+              <li>Automated assertions for HTTP status codes, JSON payloads, headers, and error contracts.</li>
+              <li>Containerized both FastAPI service and Pytest runner for deterministic execution.</li>
+            </ul>
+
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pytest</span>
+              <span class="tech-tag">Requests</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">Docker</span>
+            </div>
+
+            <div class="card-actions">
+              <a
+                href="https://github.com/sujeetrk/rest-api-test-automation.git"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                View Source on GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top-row">
+              <span class="project-badge badge-indigo">Applied AI · Infosys Internship</span>
+              <a
+                href="https://github.com/sujeetrk/AI-Content-Marketing-Optimizer"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                AI-Content-Marketing-Optimizer ↗
+              </a>
+            </div>
+
+            <h3 class="project-title">AI Automated Content Marketing Optimizer</h3>
+            <p class="project-summary">
+              End-to-end content optimization platform &amp; 5-tab <strong>Streamlit</strong> dashboard built during
+              Infosys Springboard Internship 6.0, uniting LLM generation, sentiment scoring, A/B testing, and ML auto-retraining.
+            </p>
+
+            <div class="inline-telemetry">
+              <div class="inline-stat">
+                <span class="mono strong">5 Tabs</span>
+                <span>Streamlit UI</span>
+              </div>
+              <div class="inline-stat">
+                <span class="mono strong">7 Stages</span>
+                <span>run.py Flow</span>
+              </div>
+              <div class="inline-stat">
+                <span class="mono strong">LLM + HF</span>
+                <span>NLP Engine</span>
+              </div>
+              <div class="inline-stat">
+                <span class="mono strong">RF + SMOTE</span>
+                <span>Auto-Retrain</span>
+              </div>
+            </div>
+
+            <ul class="project-bullets">
+              <li>Generates trend-optimized variants via <strong>LLaMA / Gemini APIs</strong> and scores sentiment, emotion &amp; toxicity via <strong>Hugging Face</strong>.</li>
+              <li>Runs <strong>A/B Coach</strong> winner selection, <strong>Google Sheets</strong> metrics sync, and <strong>Slack</strong> alerts.</li>
+            </ul>
+
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">LLM APIs</span>
+              <span class="tech-tag">Hugging Face</span>
+              <span class="tech-tag">Scikit-learn</span>
+            </div>
+
+            <div class="card-actions">
+              <a
+                href="https://github.com/sujeetrk/AI-Content-Marketing-Optimizer"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                View Source ↗
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm"
+                data-open-streamlit
+              >
+                Preview Streamlit UI
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm"
+                data-cert-id="infosys-internship"
+              >
+                Certificate
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Work Experience (Dedicated 1-screen view) -->
+    <section class="page-section" id="experience">
+      <div class="container panel-inner">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Industry Exposure</span>
+            <h2 class="section-title">Work Experience</h2>
+          </div>
+          <button type="button" class="text-link link-btn" data-cert-id="infosys-internship">
+            View Internship Certificate →
+          </button>
+        </div>
+
+        <div class="exp-layout">
+          <div class="info-card">
+            <div class="card-kicker">Virtual Internship · Applied AI &amp; NLP</div>
+            <div class="exp-header">
+              <div>
+                <h3>AI Virtual Intern</h3>
+                <p class="org-name">Infosys Springboard · Internship 6.0 (B3)</p>
+              </div>
+              <span class="date-chip">Sep 2025 – Nov 2025</span>
+            </div>
+
+            <p class="exp-project-label">
+              Project: <strong>AI-Based Automated Content Marketing Optimizer</strong>
+            </p>
+
+            <ul class="project-bullets">
+              <li>
+                Developed an AI-based content optimization solution using <strong>LLM APIs</strong> and
+                <strong>Hugging Face NLP</strong> models to automate content analysis, scoring, and improvement.
+              </li>
+              <li>
+                Implemented <strong>A/B testing</strong> and ML-based performance evaluation using engagement metrics
+                and statistical analysis to compare content variants systematically.
+              </li>
+            </ul>
+
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">LLM APIs</span>
+              <span class="tech-tag">Hugging Face</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Google Sheets &amp; Slack</span>
+            </div>
+
+            <div class="card-actions">
+              <a
+                href="https://github.com/sujeetrk/AI-Content-Marketing-Optimizer"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                GitHub Repository ↗
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm"
+                data-open-streamlit
+              >
+                Preview Streamlit App
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm"
+                data-cert-id="infosys-internship"
+              >
+                View Certificate
+              </button>
+              <a
+                href="https://verify.onwingspan.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+              >
+                Verify ↗
+              </a>
+            </div>
+          </div>
+
+          <aside class="info-card exp-highlights-card" aria-label="Internship Summary">
+            <div class="card-kicker">Internship Highlights &amp; Architecture</div>
+            <div class="exp-stats-grid">
+              <div class="exp-stat-box">
+                <span class="detail-label">Duration</span>
+                <span class="detail-val">Sep 15 – Nov 25, 2025</span>
+              </div>
+              <div class="exp-stat-box">
+                <span class="detail-label">Interface</span>
+                <span class="detail-val">5-Tab Streamlit Dashboard</span>
+              </div>
+              <div class="exp-stat-box">
+                <span class="detail-label">ML Pipeline</span>
+                <span class="detail-val">RandomForest + SMOTE Auto-Retrain</span>
+              </div>
+              <div class="exp-stat-box">
+                <span class="detail-label">Credential</span>
+                <span class="detail-val">Issued Jan 13, 2026 · Verified</span>
+              </div>
+            </div>
+            <p class="exp-note">
+              Built as a modular local Streamlit &amp; CLI pipeline (<code>app.py</code> &amp; <code>run.py</code>)
+              with Content Engine, Sentiment Analyzer, A/B Coach, Metrics Hub, and Slack Notifier.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Education (Dedicated 1-screen view: B.Tech, 12th, 10th) -->
+    <section class="page-section section-alt" id="education">
+      <div class="container panel-inner">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Academic Background</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+        </div>
+
+        <div class="edu-stack">
+          <!-- B.Tech Featured Card -->
+          <article class="info-card edu-featured-card">
+            <div class="edu-top-bar">
+              <div>
+                <div class="card-kicker">Undergraduate Degree</div>
+                <h3>Bachelor of Technology (B.Tech) — Computer Science &amp; Engineering (AI &amp; ML)</h3>
+                <p class="org-name">Jain (Deemed-to-be University), Bengaluru</p>
+              </div>
+              <div class="edu-badges">
+                <span class="date-chip">2023 – Expected 2027</span>
+                <span class="score-pill mono">CGPA: 9.23 / 10</span>
+              </div>
+            </div>
+
+            <div class="coursework-block">
+              <span class="coursework-title">Relevant Coursework</span>
+              <div class="tag-row">
+                <span class="tech-tag">Data Structures &amp; Algorithms</span>
+                <span class="tech-tag">Object-Oriented Programming</span>
+                <span class="tech-tag">Operating Systems</span>
+                <span class="tech-tag">Database Management Systems</span>
+                <span class="tech-tag">Computer Networks</span>
+                <span class="tech-tag">Machine Learning</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12th and 10th Cards -->
+          <div class="two-col-grid">
+            <article class="info-card">
+              <div class="edu-school-top">
+                <div>
+                  <div class="card-kicker">Class XII · Senior Secondary</div>
+                  <h3>Sri Chaitanya Techno School</h3>
+                  <p class="org-name">CBSE Board · PCMB</p>
+                </div>
+                <span class="score-pill mono">65%</span>
+              </div>
+              <div class="tag-row">
+                <span class="tech-tag">Physics</span>
+                <span class="tech-tag">Chemistry</span>
+                <span class="tech-tag">Mathematics</span>
+                <span class="tech-tag">Biology</span>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="edu-school-top">
+                <div>
+                  <div class="card-kicker">Class X · Secondary School</div>
+                  <h3>Narayana E-Techno School</h3>
+                  <p class="org-name">CBSE Board · Science</p>
+                </div>
+                <span class="score-pill mono">89%</span>
+              </div>
+              <div class="tag-row">
+                <span class="tech-tag">Science</span>
+                <span class="tech-tag">Mathematics</span>
+                <span class="tech-tag">CBSE Curriculum</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Technical Skills (Fits cleanly in 1 viewport) -->
+    <section class="page-section" id="skills">
+      <div class="container panel-inner">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Engineering Toolkit</span>
+            <h2 class="section-title">Technical Skills</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <span class="skill-kicker">Core Languages</span>
+            <h3>Programming Languages</h3>
+            <p class="skill-note">Systems programming, backend services, and database querying.</p>
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <span class="skill-kicker">Theory &amp; Architecture</span>
+            <h3>CS Fundamentals</h3>
+            <p class="skill-note">Core computer science foundations applied across systems &amp; interviews.</p>
+            <div class="tag-row">
+              <span class="tech-tag">Data Structures &amp; Algorithms</span>
+              <span class="tech-tag">OOP</span>
+              <span class="tech-tag">Operating Systems</span>
+              <span class="tech-tag">DBMS</span>
+              <span class="tech-tag">Computer Networks</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <span class="skill-kicker">Service Engineering</span>
+            <h3>Backend &amp; APIs</h3>
+            <p class="skill-note">High-throughput REST services and automated contract validation.</p>
+            <div class="tag-row">
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">REST APIs</span>
+              <span class="tech-tag">HTTP</span>
+              <span class="tech-tag">API Testing</span>
+              <span class="tech-tag">Pytest</span>
+              <span class="tech-tag">Requests</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <span class="skill-kicker">Applied Intelligence</span>
+            <h3>AI &amp; Machine Learning</h3>
+            <p class="skill-note">LLM workflows, transformer pipelines, and predictive modeling.</p>
+            <div class="tag-row">
+              <span class="tech-tag">Machine Learning</span>
+              <span class="tech-tag">NLP</span>
+              <span class="tech-tag">Generative AI</span>
+              <span class="tech-tag">LLM APIs</span>
+              <span class="tech-tag">Hugging Face</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">TensorFlow</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <span class="skill-kicker">Infrastructure &amp; GPU</span>
+            <h3>Systems &amp; DevOps</h3>
+            <p class="skill-note">GPU acceleration, containerized testing, Linux, and version control.</p>
+            <div class="tag-row">
+              <span class="tech-tag">CUDA</span>
+              <span class="tech-tag">GPU Scheduling</span>
+              <span class="tech-tag">Linux</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">Git</span>
+              <span class="tech-tag">GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <span class="skill-kicker">Scientific Stack</span>
+            <h3>Data &amp; Vision Libraries</h3>
+            <p class="skill-note">Numerical computation, tabular analysis, and image processing.</p>
+            <div class="tag-row">
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">OpenCV</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Certificates (Fits cleanly in 1 viewport) -->
+    <section class="page-section section-alt" id="certificates">
+      <div class="container panel-inner">
+        <div class="section-header cert-header">
+          <div>
+            <span class="eyebrow">Verified Credentials</span>
+            <h2 class="section-title">Certifications &amp; Achievements</h2>
+            <p class="section-desc">
+              Click <strong>View Certificate</strong> to inspect or download the exact original certificate PDF.
+            </p>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Filter certificates">
+            <button type="button" class="filter-pill active" data-filter="all">All (6)</button>
+            <button type="button" class="filter-pill" data-filter="ai">AI &amp; Internship (3)</button>
+            <button type="button" class="filter-pill" data-filter="achievement">Hackathons (1)</button>
+            <button type="button" class="filter-pill" data-filter="systems">Systems &amp; Git (2)</button>
+          </div>
+        </div>
+
+        <div class="certs-grid" id="certsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 7: Contact (Fits cleanly in 1 viewport) -->
+    <section class="page-section" id="contact">
+      <div class="container panel-inner">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <span class="eyebrow">Let’s Connect</span>
+            <h2>Ready to contribute to your engineering team.</h2>
+            <p>
+              Seeking <strong>Software Engineer</strong>, <strong>Backend Developer</strong>, or
+              <strong>AI/ML Engineer</strong> opportunities. Reach out directly via email, LinkedIn,
+              or download my one-page resume below.
+            </p>
+            <div class="contact-details-grid">
+              <div class="contact-detail-box">
+                <span class="detail-label">Email</span>
+                <a href="mailto:sujeetrk2405@gmail.com" class="detail-val">sujeetrk2405@gmail.com</a>
+              </div>
+              <div class="contact-detail-box">
+                <span class="detail-label">Phone</span>
+                <a href="tel:+919480284068" class="detail-val">+91 9480284068</a>
+              </div>
+              <div class="contact-detail-box">
+                <span class="detail-label">Location</span>
+                <span class="detail-val">Bengaluru, India</span>
+              </div>
+              <div class="contact-detail-box">
+                <span class="detail-label">Profiles</span>
+                <span class="detail-val">
+                  <a href="https://github.com/sujeetrk" target="_blank" rel="noopener noreferrer">GitHub ↗</a> ·
+                  <a href="https://www.linkedin.com/in/sujeeth-rk24" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:sujeetrk2405@gmail.com" class="btn btn-primary btn-lg">
+              Email sujeetrk2405@gmail.com
+            </a>
+            <button type="button" class="btn btn-secondary btn-lg" data-open-resume>
+              Preview Resume PDF
+            </button>
+            <a
+              href="./resume/Sujeeth_RK_Resume.pdf"
+              download="Sujeeth_RK_Resume.pdf"
+              class="btn btn-outline btn-lg"
+            >
+              Download Resume (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Sujeeth R K · Bengaluru, India</span>
+      <span>Light Mode · Portfolio</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Certificate & Resume PDF Viewer Modal -->
+  <div class="modal-backdrop" id="docModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-issuer" id="modalIssuer">Credential</span>
+          <h3 class="modal-title" id="modalTitle">Document Viewer</h3>
+          <p class="modal-meta" id="modalMeta"></p>
+        </div>
+
+        <div class="modal-controls">
+          <button type="button" class="btn btn-outline btn-sm" id="modalPrevBtn" title="Previous Certificate">← Prev</button>
+          <button type="button" class="btn btn-outline btn-sm" id="modalNextBtn" title="Next Certificate">Next →</button>
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline btn-sm"
+            id="modalVerifyBtn"
+            hidden
+          >
+            Verify Online ↗
+          </a>
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline btn-sm"
+            id="modalOpenTabBtn"
+          >
+            Open Tab ↗
+          </a>
+          <a
+            href="#"
+            download
+            class="btn btn-primary btn-sm"
+            id="modalDownloadBtn"
+          >
+            Download PDF
+          </a>
+          <button
+            type="button"
+            class="modal-close-btn"
+            id="modalCloseBtn"
+            aria-label="Close document viewer"
+            title="Close (Esc)"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <iframe
+          id="modalPdfFrame"
+          class="pdf-frame"
+          title="Certificate PDF Preview"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Streamlit Internship Showcase Modal -->
+  <div class="modal-backdrop" id="streamlitModal" hidden aria-hidden="true">
+    <div class="modal-dialog modal-dialog-showcase" role="dialog" aria-modal="true" aria-labelledby="stModalTitle">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-issuer">Infosys Springboard Internship · Local Streamlit App</span>
+          <h3 class="modal-title" id="stModalTitle">AI Content Marketing Optimizer — Architecture &amp; Dashboard Preview</h3>
+          <p class="modal-meta">Repository: github.com/sujeetrk/AI-Content-Marketing-Optimizer · Entry points: app.py &amp; run.py</p>
+        </div>
+
+        <div class="modal-controls">
+          <a
+            href="https://github.com/sujeetrk/AI-Content-Marketing-Optimizer"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-sm"
+          >
+            Open GitHub Repo ↗
+          </a>
+          <button
+            type="button"
+            class="btn btn-outline btn-sm"
+            data-cert-id="infosys-internship"
+          >
+            View Certificate
+          </button>
+          <button
+            type="button"
+            class="modal-close-btn"
+            id="stModalCloseBtn"
+            aria-label="Close Streamlit preview"
+            title="Close (Esc)"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="st-modal-body">
+        <div class="st-notice">
+          <strong>Interactive App Walkthrough:</strong> This project runs locally on Streamlit (<code>streamlit run app.py</code>) and requires API keys in <code>.env</code> (Groq/Gemini, Hugging Face, Google Sheets, Slack). Explore each dashboard tab and module below.
+        </div>
+
+        <!-- Mirrors exact st.tabs from app.py -->
+        <div class="st-tabs-bar" role="tablist" aria-label="Streamlit Dashboard Tabs">
+          <button type="button" class="st-tab active" data-st-tab="generator">🚀 Content Generator (Trend-Based)</button>
+          <button type="button" class="st-tab" data-st-tab="sentiment">💬 Sentiment Engine</button>
+          <button type="button" class="st-tab" data-st-tab="ab">🆚 Performance Comparison (A/B Test)</button>
+          <button type="button" class="st-tab" data-st-tab="ml">⚒️ Model Training &amp; Metrics Hub</button>
+          <button type="button" class="st-tab" data-st-tab="slack">🔔 Slack Notifications</button>
+        </div>
+
+        <div class="st-tab-stage" id="stTabStage"></div>
+
+        <div class="st-bottom-grid">
+          <div class="st-card">
+            <div class="st-card-title">7-Stage Automated Pipeline (<code>run.py</code>)</div>
+            <div class="st-pipeline-steps">
+              <span>1. Generate Content</span>
+              <span>→</span>
+              <span>2. Trend Optimize</span>
+              <span>→</span>
+              <span>3. Sentiment Score</span>
+              <span>→</span>
+              <span>4. A/B Coach</span>
+              <span>→</span>
+              <span>5. Sheets Sync</span>
+              <span>→</span>
+              <span>6. Auto-Retrain ML</span>
+              <span>→</span>
+              <span>7. Slack Alert</span>
+            </div>
+          </div>
+
+          <div class="st-card">
+            <div class="st-card-head">
+              <span class="st-card-title">Run Locally on Streamlit</span>
+              <button type="button" class="btn btn-outline btn-sm" id="copyRunCmdBtn">Copy Commands</button>
+            </div>
+            <pre class="st-code-block" id="stRunCommands">git clone https://github.com/sujeetrk/AI-Content-Marketing-Optimizer.git
+cd AI-Content-Marketing-Optimizer
+pip install -r requirements.txt
+streamlit run app.py</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
